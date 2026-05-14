@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Selected works — brand systems, product design, and visual direction for ambitious companies." />
+<meta name="theme-color" content="#0a0a1f" />
+<title>AG Studio Portfolio — Selected Works</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- Page Loader -->
+<div class="loader" id="loader">
+  <div class="loader__inner">
+    <span class="loader__count" id="loaderCount">00</span>
+    <span class="loader__label">Loading folio</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo" aria-label="Home">
+    <span class="nav__logo-mark">
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="url(#g1)" stroke-width="3"/>
+        <circle cx="20" cy="20" r="6" fill="url(#g1)"/>
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="40" y2="40">
+            <stop offset="0" stop-color="#E91E63"/>
+            <stop offset="1" stop-color="#7B2CBF"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </span>
+    <span class="nav__logo-text">studio<span class="nav__logo-dot">.</span></span>
+  </a>
+  <nav class="nav__links">
+    <a href="#work" class="nav__link"><span>01</span> Work</a>
+    <a href="#about" class="nav__link"><span>02</span> About</a>
+    <a href="#services" class="nav__link"><span>03</span> Services</a>
+    <a href="#video" class="nav__link"><span>04</span> Reel</a>
+    <a href="#contact" class="nav__link"><span>05</span> Contact</a>
+  </nav>
+  <a href="#contact" class="nav__cta">
+    Start a project
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <button class="nav__burger" id="burger" aria-label="Open menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#work">Work</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#video">Reel</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__grid">
+    <div class="hero__eyebrow">
+      <span class="dot"></span>
+      <span>Available for new work</span>
+    </div>
+
+    <h1 class="hero__title">
+      <span class="line">
+        <span class="line__inner">Design that</span>
+      </span>
+      <span class="line">
+        <span class="line__inner">earns <em>attention</em>,</span>
+      </span>
+      <span class="line">
+        <span class="line__inner">work that <span class="grad">delivers</span>.</span>
+      </span>
+    </h1>
+
+    <p class="hero__intro">
+      Independent design practice building brand systems, product interfaces, and editorial campaigns for technology companies, sports brands, and ambitious founders.
+    </p>
+
+    <div class="hero__cta">
+      <a href="#work" class="btn btn--primary">
+        <span>See selected work</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </a>
+      <a href="#contact" class="btn btn--ghost">
+        <span>Book a call</span>
+      </a>
+    </div>
+
+    <div class="hero__meta">
+      <div class="hero__meta-item">
+        <strong>10+</strong>
+        <span>Shipped projects</span>
+      </div>
+      <div class="hero__meta-item">
+        <strong>8 yrs</strong>
+        <span>In the field</span>
+      </div>
+      <div class="hero__meta-item">
+        <strong>3</strong>
+        <span>Countries served</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Visual preview stack -->
+  <aside class="hero__preview" aria-hidden="true">
+    <div class="preview-card preview-card--1">
+      <img src="assets/Business_Card__Notebook_1.png" alt="" loading="eager" />
+      <span class="preview-card__tag">Brand</span>
+    </div>
+    <div class="preview-card preview-card--2">
+      <img src="assets/Build_Different_1.png" alt="" loading="eager" />
+      <span class="preview-card__tag">Campaign</span>
+    </div>
+    <div class="preview-card preview-card--3">
+      <img src="assets/Event_Speaker_2.png" alt="" loading="eager" />
+      <span class="preview-card__tag">Editorial</span>
+    </div>
+  </aside>
+
+   <!--Marquee strip-->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>Brand Systems</span><span class="marquee__dot">●</span>
+      <span>Product Design</span><span class="marquee__dot">●</span>
+      <span>Editorial Direction</span><span class="marquee__dot">●</span>
+      <span>Campaign Design</span><span class="marquee__dot">●</span>
+      <span>Motion</span><span class="marquee__dot">●</span>
+      <span>Web Experiences</span><span class="marquee__dot">●</span>
+      <span>Brand Systems</span><span class="marquee__dot">●</span>
+      <span>Product Design</span><span class="marquee__dot">●</span>
+      <span>Editorial Direction</span><span class="marquee__dot">●</span>
+      <span>Campaign Design</span><span class="marquee__dot">●</span>
+      <span>Motion</span><span class="marquee__dot">●</span>
+      <span>Web Experiences</span><span class="marquee__dot">●</span>
+    </div>
+  </div>
+</section> 
+
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <header class="section-head">
+      <span class="section-head__index">— 02 / About</span>
+      <h2 class="section-head__title">
+        A studio of one, <em>built for scale</em>.
+      </h2>
+    </header>
+
+    <div class="about__grid">
+      <div class="about__copy">
+        <p class="about__lead">
+          I design distinctive identities and digital products for companies who refuse to look like everyone else. From early-stage startups to established B2B players, my work focuses on clarity, craft, and commercial outcomes.
+        </p>
+        <p>
+          The work is everything from brand strategy to visual systems, product UI, and the campaigns that take it all to market. I work hand-in-hand with founders, marketing leads, and engineering teams, staying close to the work from first sketch to final deploy.
+        </p>
+        <div class="about__signature">
+          <svg viewBox="0 0 200 60" fill="none">
+            <path d="M10 40 Q 30 10, 50 30 T 90 35 Q 110 20, 130 35 T 180 30" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          </svg>
+          <span>— AG Studio Lead</span>
+        </div>
+      </div>
+
+      <div class="about__skills">
+        <h3 class="about__skills-title">Specialties</h3>
+        <ul class="skills-list">
+          <li><span>01</span> Brand identity & visual systems</li>
+          <li><span>02</span> Product & interface design</li>
+          <li><span>03</span> Editorial & campaign direction</li>
+          <li><span>04</span> Web design & front-end</li>
+          <li><span>05</span> Motion & video direction</li>
+          <li><span>06</span> Pitch & investor decks</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK / PORTFOLIO -->
+<section class="work" id="work">
+  <div class="container">
+    <header class="section-head">
+      <span class="section-head__index">— 01 / Selected work</span>
+      <h2 class="section-head__title">
+        Recent <em>case studies</em>.
+      </h2>
+      <p class="section-head__sub">
+        Each project below is a cluster — click the cover to flip through every artwork, mockup, and variant in the gallery.
+      </p>
+      <div class="section-head__filters" role="tablist">
+        <button class="chip is-active" data-filter="all">All</button>
+        <button class="chip" data-filter="brand">Brand</button>
+        <button class="chip" data-filter="product">Product</button>
+        <button class="chip" data-filter="campaign">Campaign</button>
+        <button class="chip" data-filter="editorial">Editorial</button>
+      </div>
+    </header>
+
+    <div class="work__grid">
+
+      <!-- 1. Intertec brand identity (3 images) -->
+      <article class="project project--feature" data-cat="brand"
+        data-project='{
+          "title":"Intertec — Your Trusted Solution Partner",
+          "category":"Brand identity · Stationery & collateral",
+          "year":"2025",
+          "description":"A full brand identity rollout for Intertec, a B2B technology partner. The system pairs a confident magenta-to-purple gradient with a clean wordmark, applied across stationery, notebooks, and event banners.",
+          "images":[
+            "assets/Business_Card__Notebook_1.png",
+            "assets/Business_Card__Notebook_2.png",
+            "assets/Banners.png"
+          ]
+        }'>
+        <div class="project__link">
+          <div class="project__media">
+            <img src="assets/Business_Card__Notebook_1.png" alt="Intertec brand identity stationery" loading="lazy" />
+            <span class="project__count">3 images</span>
+            <span class="project__hover">Open gallery →</span>
+          </div>
+          <div class="project__meta">
+            <div>
+              <span class="project__cat">Brand identity · Stationery</span>
+              <h3 class="project__title">Intertec — Your Trusted Solution Partner</h3>
+            </div>
+            <span class="project__year">2025</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. CourtCubs Build Different campaign (6 images) -->
+      <article class="project" data-cat="campaign"
+        data-project='{
+          "title":"CourtCubs — Build Different",
+          "category":"Campaign · Social key visuals",
+          "year":"2026",
+          "description":"Launch campaign for CourtCubs, a basketball training app for young athletes. Six variations of the Build Different key visual — bold orange typography on court-line navy, paired with the in-app product shot.",
+          "images":[
+            "assets/Build_Different_1.png",
+            "assets/Build_Different_2.png",
+            "assets/Build_Different_3.png",
+            "assets/Build_Different_4.png",
+            "assets/Build_Different_5.png",
+            "assets/Build_Different_6.png"
+          ]
+        }'>
+        <div class="project__link">
+          <div class="project__media">
+            <img src="assets/Build_Different_1.png" alt="CourtCubs Build Different basketball app campaign" loading="lazy" />
+            <span class="project__count">6 images</span>
+            <span class="project__hover">Open gallery →</span>
+          </div>
+          <div class="project__meta">
+            <div>
+              <span class="project__cat">Campaign · Social</span>
+              <h3 class="project__title">CourtCubs — Build Different</h3>
+            </div>
+            <span class="project__year">2026</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Event speaker series (3 variations) -->
+      <article class="project" data-cat="editorial"
+        data-project='{
+          "title":"Reach The Moon — Speaker poster series",
+          "category":"Editorial · Event poster",
+          "year":"2025",
+          "description":"Three layout explorations for the How To Reach The Moon Without A Rocket speaker session at Intertec. Dramatic typography, custom moon glyph, and a confident portrait-led composition.",
+          "images":[
+            "assets/Event_Speaker_1.png",
+            "assets/Event_Speaker_2.png",
+            "assets/Event_Speaker_3.png"
+          ]
+        }'>
+        <div class="project__link">
+          <div class="project__media project__media--tall">
+            <img src="assets/Event_Speaker_1.png" alt="How to reach the moon speaker poster" loading="lazy" />
+            <span class="project__count">3 images</span>
+            <span class="project__hover">Open gallery →</span>
+          </div>
+          <div class="project__meta">
+            <div>
+              <span class="project__cat">Editorial · Poster</span>
+              <h3 class="project__title">Reach The Moon — Speaker series</h3>
+            </div>
+            <span class="project__year">2025</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. LinkedIn carousel — Dutch logistics (6 slides) -->
+      <article class="project project--feature" data-cat="editorial"
+        data-project='{
+          "title":"Dutch Logistics — Thought leadership carousel",
+          "category":"Editorial · LinkedIn carousel",
+          "year":"2026",
+          "description":"A six-slide LinkedIn carousel for Intertec on the quiet redrawing of the Dutch logistics map. Long-form thinking distilled into a scrollable narrative with consistent typography and gradient accents.",
+          "images":[
+            "assets/LinkedIn_Carousel1.png",
+            "assets/LinkedIn_Carousel2.png",
+            "assets/LinkedIn_Carousel3.png",
+            "assets/LinkedIn_Carousel4.png",
+            "assets/LinkedIn_Carousel5.png",
+            "assets/LinkedIn_Carousel6.png"
+          ]
+        }'>
+        <div class="project__link">
+          <div class="project__media">
+            <img src="assets/LinkedIn_Carousel1.png" alt="Dutch logistics LinkedIn carousel" loading="lazy" />
+            <span class="project__count">6 slides</span>
+            <span class="project__hover">Open gallery →</span>
+          </div>
+          <div class="project__meta">
+            <div>
+              <span class="project__cat">Editorial · LinkedIn carousel</span>
+              <h3 class="project__title">Dutch Logistics — Thought leadership</h3>
+            </div>
+            <span class="project__year">2026</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. Basketball app product shot (1 image) -->
+      <article class="project" data-cat="product"
+        data-project='{
+          "title":"CourtCubs — Training platform",
+          "category":"Product · Mobile app shoot",
+          "year":"2026",
+          "description":"Product hero shot for the CourtCubs training platform — the U14 Explosive Power program shown in real context with athlete talent.",
+          "images":[
+            "assets/Basketball_player_app.png"
+          ]
+        }'>
+        <div class="project__link">
+          <div class="project__media project__media--tall">
+            <img src="assets/Basketball_player_app.png" alt="CourtCubs basketball training app" loading="lazy" />
+            <span class="project__count">1 image</span>
+            <span class="project__hover">Open gallery →</span>
+          </div>
+          <div class="project__meta">
+            <div>
+              <span class="project__cat">Product · Mobile app</span>
+              <h3 class="project__title">CourtCubs — Training platform</h3>
+            </div>
+            <span class="project__year">2026</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. Editorial article covers (3 images) -->
+      <article class="project" data-cat="editorial"
+        data-project='{
+          "title":"Intertec — Editorial article covers",
+          "category":"Editorial · Blog & social",
+          "year":"2025",
+          "description":"A series of three blog cover designs for Intertec — Custom Software vs Off-the-Shelf, Nearshore vs Offshore Development, and Why Digital Transformation Is Essential For Business Growth. Consistent typography, gradient overlays, and author attribution.",
+          "images":[
+            "assets/Custom_Software_vs_OfftheShelf_Solution_EN.png",
+            "assets/Nearshore_vs__Offshore_Software_Development_EN.png",
+            "assets/Why_Digital_Transformation_Is_Essential_For_Business_Growth_EN.png"
+          ]
+        }'>
+        <div class="project__link">
+          <div class="project__media">
+            <img src="assets/Custom_Software_vs_OfftheShelf_Solution_EN.png" alt="Editorial article covers series" loading="lazy" />
+            <span class="project__count">3 covers</span>
+            <span class="project__hover">Open gallery →</span>
+          </div>
+          <div class="project__meta">
+            <div>
+              <span class="project__cat">Editorial · Article covers</span>
+              <h3 class="project__title">Intertec — Editorial covers</h3>
+            </div>
+            <span class="project__year">2025</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7. Zara homepage redesign (1 image) -->
+      <article class="project" data-cat="product"
+        data-project='{
+          "title":"Zara — Homepage redesign concept",
+          "category":"Product · E-commerce concept",
+          "year":"2024",
+          "description":"A self-initiated redesign of the Zara homepage in Figma — refining the editorial hierarchy, trending grid, lookbook gallery, and newsletter capture for a cleaner buyer journey.",
+          "images":[
+            "assets/Figma_Zara_Homepage.jpg"
+          ]
+        }'>
+        <div class="project__link">
+          <div class="project__media project__media--tall">
+            <img src="assets/Figma_Zara_Homepage.jpg" alt="Zara homepage redesign concept" loading="lazy" />
+            <span class="project__count">1 image</span>
+            <span class="project__hover">Open gallery →</span>
+          </div>
+          <div class="project__meta">
+            <div>
+              <span class="project__cat">Product · E-commerce</span>
+              <h3 class="project__title">Zara — Homepage redesign</h3>
+            </div>
+            <span class="project__year">2024</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Project gallery">
+  <button class="lightbox__close" id="lbClose" aria-label="Close gallery">
+    <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M4 4L18 18M18 4L4 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+
+  <div class="lightbox__head">
+    <div class="lightbox__title-block">
+      <span class="lightbox__cat" id="lbCat"></span>
+      <h3 class="lightbox__title" id="lbTitle"></h3>
+    </div>
+    <div class="lightbox__counter">
+      <span id="lbIndex">1</span><span class="lightbox__counter-sep">/</span><span id="lbTotal">1</span>
+    </div>
+  </div>
+
+  <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous image">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="lightbox__stage" id="lbStage">
+    <img id="lbImage" src="" alt="" />
+  </div>
+
+  <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next image">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="lightbox__foot">
+    <p class="lightbox__desc" id="lbDesc"></p>
+    <div class="lightbox__thumbs" id="lbThumbs"></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <header class="section-head">
+      <span class="section-head__index">— 03 / Services</span>
+      <h2 class="section-head__title">
+        Things I <em>do well</em>.
+      </h2>
+    </header>
+
+    <div class="services__grid">
+      <article class="service">
+        <div class="service__num">01</div>
+        <h3 class="service__title">Brand Identity</h3>
+        <p class="service__desc">Logo systems, visual identity, brand guidelines, and the supporting assets that make a company unmistakable across every touchpoint.</p>
+        <ul class="service__tags">
+          <li>Logo</li><li>Guidelines</li><li>Stationery</li><li>Print</li>
+        </ul>
+      </article>
+
+      <article class="service">
+        <div class="service__num">02</div>
+        <h3 class="service__title">Product Design</h3>
+        <p class="service__desc">End-to-end interface design for web and mobile products — from early wireframes through polished UI and design system handoff.</p>
+        <ul class="service__tags">
+          <li>UX</li><li>UI</li><li>Prototypes</li><li>Design systems</li>
+        </ul>
+      </article>
+
+      <article class="service">
+        <div class="service__num">03</div>
+        <h3 class="service__title">Campaign Design</h3>
+        <p class="service__desc">Launch creative, social campaigns, and content series that travel further than a static post. Built for performance and shareability.</p>
+        <ul class="service__tags">
+          <li>Social</li><li>Posters</li><li>Ads</li><li>Content</li>
+        </ul>
+      </article>
+
+      <article class="service">
+        <div class="service__num">04</div>
+        <h3 class="service__title">Web & Front-End</h3>
+        <p class="service__desc">Marketing sites, landing pages, and bespoke web experiences. Designed, built, and shipped — no handoff drama.</p>
+        <ul class="service__tags">
+          <li>Sites</li><li>Landing pages</li><li>Animation</li><li>CMS</li>
+        </ul>
+      </article>
+
+      <article class="service">
+        <div class="service__num">05</div>
+        <h3 class="service__title">Editorial & Decks</h3>
+        <p class="service__desc">Pitch decks, investor materials, white papers, and long-form editorial pieces. Story, layout, and visuals that earn attention.</p>
+        <ul class="service__tags">
+          <li>Decks</li><li>Reports</li><li>LinkedIn</li><li>Newsletters</li>
+        </ul>
+      </article>
+
+      <article class="service">
+        <div class="service__num">06</div>
+        <h3 class="service__title">Art Direction</h3>
+        <p class="service__desc">Creative direction for shoots, video, and ongoing brand output. Bringing the right people together to make the right thing.</p>
+        <ul class="service__tags">
+          <li>Photography</li><li>Video</li><li>Styling</li><li>Production</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO / REEL -->
+<section class="video" id="video">
+  <div class="container">
+    <header class="section-head">
+      <span class="section-head__index">— 04 / Motion reel</span>
+      <h2 class="section-head__title">
+        Work in <em>motion</em>.
+      </h2>
+      <p class="section-head__sub">
+        Drop a Google Drive share link below to preview a video in this slot.
+      </p>
+    </header>
+
+    <div class="video__player">
+      <div class="video__frame" id="videoFrame">
+        <div class="video__placeholder" id="videoPlaceholder">
+          <div class="video__placeholder-icon">
+            <svg viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="32" r="31" stroke="url(#vg)" stroke-width="1.5"/>
+              <path d="M26 22 L44 32 L26 42 Z" fill="url(#vg)"/>
+              <defs>
+                <linearGradient id="vg" x1="0" y1="0" x2="64" y2="64">
+                  <stop offset="0" stop-color="#E91E63"/>
+                  <stop offset="1" stop-color="#7B2CBF"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <p>Paste a Google Drive video link below to load</p>
+        </div>
+        <iframe id="videoIframe" src="" frameborder="0" allow="autoplay" allowfullscreen style="display:none;"></iframe>
+      </div>
+
+      <div class="video__controls">
+        <label class="video__label" for="driveUrl">Google Drive link</label>
+        <div class="video__input-row">
+          <input
+            type="url"
+            id="driveUrl"
+            placeholder="https://drive.google.com/file/d/FILE_ID/view"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button class="btn btn--primary" id="loadVideo">
+            <span>Load video</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <p class="video__hint" id="videoHint">
+          Tip: Make sure the file's share setting is <strong>"Anyone with the link"</strong>. Both <code>/file/d/…/view</code> and <code>?id=…</code> formats are supported.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact__inner">
+      <div class="contact__top">
+        <span class="section-head__index">— 05 / Let's talk</span>
+        <h2 class="contact__title">
+          Have a project <br />
+          in mind? <em>Let's build it.</em>
+        </h2>
+        <p class="contact__sub">
+          Tell me what you're making and we'll go from there. The best briefs are short and honest.
+        </p>
+      </div>
+
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field field--full">
+          <label for="company">Company / Project</label>
+          <input type="text" id="company" name="company" autocomplete="organization" />
+        </div>
+        <!--
+        <div class="field field--full">
+          <label for="budget">Budget range</label>
+          <div class="field__chips">
+            <label><input type="radio" name="budget" value="5-15k" /><span>$5 — 15k</span></label>
+            <label><input type="radio" name="budget" value="15-40k" /><span>$15 — 40k</span></label>
+            <label><input type="radio" name="budget" value="40k+" /><span>$40k+</span></label>
+            <label><input type="radio" name="budget" value="not-sure" /><span>Not sure yet</span></label>
+          </div>
+        </div>-->
+        <div class="field field--full">
+          <label for="message">Tell me about it</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <div class="contact__submit">
+          <button type="submit" class="btn btn--primary btn--lg">
+            <span>Send message</span>
+            <svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+          <span class="contact__or">or email <a href="mailto:grualek@gmail.com">grualek@gmail.com</a></span>
+        </div>
+      </form>
+
+      <div class="contact__socials">
+        <a href="https://www.instagram.com/grualeksandar/" aria-label="Instagram">Instagram ↗</a>
+        <a href="https://www.linkedin.com/in/galeksandar/" aria-label="LinkedIn">LinkedIn ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <span class="nav__logo-mark">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="18" stroke="url(#g2)" stroke-width="3"/>
+          <circle cx="20" cy="20" r="6" fill="url(#g2)"/>
+          <defs>
+            <linearGradient id="g2" x1="0" y1="0" x2="40" y2="40">
+              <stop offset="0" stop-color="#E91E63"/>
+              <stop offset="1" stop-color="#7B2CBF"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      <span>© 2026 Studio. Crafted with care.</span>
+    </div>
+    <div class="footer__time" id="footerTime">— : —</div>
+    <a href="#top" class="footer__top">Back to top ↑</a>
+  </div>
+</footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
